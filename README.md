@@ -5,7 +5,7 @@
 
 <!-- STATUS BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Live%20%F0%9F%9F%A2-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active%20Development-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PRs-Welcome-orange?style=for-the-badge" />
@@ -13,14 +13,14 @@
 
 <!-- TECH BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-14-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-20-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-0.100-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-LLaMA3-8B5CF6?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
@@ -67,7 +67,7 @@
 
 **NexusIQ** is a full-stack AI-powered business intelligence platform built with **Next.js + Node.js + Python FastAPI** and powered by **Groq LLaMA3 + scikit-learn**. It enables businesses to upload their CSV data, ask questions in plain English, get instant AI-generated charts, run ML-powered revenue forecasting, predict customer churn, and build custom dashboards — all without writing a single line of SQL or code.
 
-This is the most complex project in the portfolio. NexusIQ combines a **Next.js frontend**, **Node.js API gateway**, **Python AI engine**, **ML models**, and **MongoDB** — a true full-stack AI platform that solves a real $50B+ market problem.
+The system is split into a Next.js frontend, Node.js API gateway, Python AI service, and MongoDB persistence layer. It is a portfolio project and its analytical outputs should be validated against the underlying dataset before business decisions are made.
 
 ---
 
@@ -110,7 +110,7 @@ NexusIQ bridges the **business intelligence gap** by combining:
 
 > Upload → Ask → See Charts → Predict → Decide
 
-In under **60 seconds**, any business owner can go from raw CSV data to actionable AI insights with charts, forecasts, and customer risk predictions.
+The application turns uploaded CSV data into AI-generated summaries and chart suggestions, plus exploratory forecasts and customer risk indicators. Response time and output quality depend on dataset size, hosting resources, and AI-provider availability.
 
 ---
 
@@ -122,7 +122,7 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 
 ### 🤖 Natural Language Query Engine
 - Ask questions in plain English
-- Groq LLaMA3-70B analyzes your data
+- Groq-hosted Llama 3.3 70B generates a response using up to 100 rows of dataset context
 - Auto-selects best chart type
 - Returns answer + visual + insight
 
@@ -131,8 +131,8 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 
 ### 📈 Revenue Forecasting
 - scikit-learn ML model
-- Polynomial regression on historical data
-- Predicts next 3, 6, or 12 months
+- Degree-2 polynomial regression on historical values
+- Generates forecasts for the requested number of future periods
 - Growth rate calculation + trend chart
 
 </td>
@@ -141,9 +141,9 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 <td>
 
 ### 👥 Customer Churn Prediction
-- Random Forest classification model
-- Scores each customer 0-100% churn risk
-- High / Medium / Low risk classification
+- Heuristic customer-risk scoring from transaction counts and optional transaction values
+- Produces heuristic risk scores; these are not calibrated churn probabilities
+- High / Medium / Low heuristic risk bands
 - Action recommendations per customer
 
 </td>
@@ -186,8 +186,8 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 ### Frontend
 | Technology | Version | Purpose |
 |---|---|---|
-| ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white&style=flat) Next.js | 14.x | React framework + App Router |
-| ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwind-css&logoColor=white&style=flat) TailwindCSS | 3.x | Styling |
+| ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white&style=flat) Next.js | 16.x | React framework + App Router |
+| ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwind-css&logoColor=white&style=flat) TailwindCSS | 3.4.x | Styling |
 | Recharts | Latest | Charts (bar/line/pie/area) |
 | Axios | Latest | HTTP client |
 | Lucide React | Latest | Icons |
@@ -216,12 +216,12 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 ### Infrastructure
 | Service | Purpose | Cost |
 |---|---|---|
-| Vercel | Next.js + Node.js hosting | **Free** |
-| Railway / Render | Python AI engine hosting | **Free** |
-| MongoDB Atlas | Cloud database (M0) | **Free** |
-| Groq API | LLaMA3-70B inference | **Free** |
+| Vercel | Next.js and serverless hosting | Plan-dependent |
+| Railway / Render | Python AI engine hosting | Plan-dependent |
+| MongoDB Atlas | Cloud database | Plan-dependent |
+| Groq API | LLM inference | Plan-dependent |
 
-> 💡 **Total infrastructure cost: $0/month**
+> 💡 **Total infrastructure cost depends on the selected hosting, database, and AI service plans.**
 
 ---
 
@@ -229,7 +229,7 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                      CLIENT LAYER (Next.js 14)                  │
+│                      CLIENT LAYER (Next.js 16)                  │
 │                                                                 │
 │  Landing → Auth → Dashboard                                     │
 │           ├── Overview (stats + recent datasets)                │
@@ -261,7 +261,7 @@ In under **60 seconds**, any business owner can go from raw CSV data to actionab
 │                                                                 │
 │  POST /ai/query    → Groq LLaMA3 analyzes data → JSON + chart  │
 │  POST /ai/forecast → scikit-learn ML model → predictions       │
-│  POST /ai/churn    → Random Forest → churn probabilities       │
+│  POST /ai/churn    → Heuristic scoring → customer risk indicators       │
 └──────────────┬──────────────────────────────────────────────────┘
                │ Mongoose ODM
 ┌──────────────▼──────────────────────────────────────────────────┐
@@ -287,7 +287,7 @@ Node.js fetches dataset from MongoDB
         ↓
 Sends to Python: question + columns + full data
         ↓
-Groq LLaMA3-70B analyzes up to 100 rows
+Groq-hosted Llama 3.3 70B receives up to 100 rows
         ↓
 Returns:
   answer      → "Product C had the highest revenue at $32,000"
@@ -403,7 +403,7 @@ cd server
 npm install
 ```
 
-Create `server/.env`:
+Copy `server/.env.example` to `server/.env` and replace each placeholder with your own credentials:
 
 ```env
 PORT=5000
@@ -435,7 +435,7 @@ venv\Scripts\activate    # Windows
 pip install -r requirements.txt
 ```
 
-Create `ai-engine/.env`:
+Copy `ai-engine/.env.example` to `ai-engine/.env` and add your Groq API key:
 
 ```env
 GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -462,7 +462,7 @@ cd ../client
 npm install
 ```
 
-Create `client/.env.local`:
+Copy `client/.env.example` to `client/.env.local` for local development:
 
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:5000/api
@@ -548,6 +548,19 @@ npm run dev
 
 ---
 
+## ⚠️ Analytical Limitations
+
+- Natural-language analysis sends only a limited dataset context (up to 100 rows) to the language model; answers may not reflect rows outside that sample.
+- Revenue forecasting currently uses degree-2 polynomial regression over the supplied sequence. It is an exploratory baseline, not a validated forecasting model.
+- Customer risk scores are produced by a heuristic based on transaction count and, when supplied, total transaction value. The current implementation does not train a Random Forest classifier or use observed churn labels, so these scores must not be described as calibrated churn probabilities.
+- AI-generated answers, charts, forecasts, and risk indicators can be inaccurate. Validate results independently before using them for business decisions.
+
+## 🔐 Data and Privacy Notes
+
+Uploaded datasets are sent through the application API and may be processed by the configured AI provider. Review the deployment's access controls, database retention, provider terms, and data handling before uploading confidential, personal, or commercially sensitive information. Use anonymized sample data when evaluating the project.
+
+---
+
 ## 📸 Screenshots
 
 ### 🏠 Landing Page
@@ -624,8 +637,8 @@ Docs:     Documentation
 
 ### Farhan Naeem
 
-**BS Computer Science Student**
-Full Stack Developer | AI Engineer | Problem Solver
+**AI Engineer**
+Generative AI | LLM Applications | Python & Backend Engineering
 
 [![GitHub](https://img.shields.io/badge/GitHub-farhannaeem00-181717?style=for-the-badge&logo=github)](https://github.com/farhannaeem00)
 
